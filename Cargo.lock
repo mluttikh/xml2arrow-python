@@ -1060,7 +1060,8 @@ checksum = "589f6da84c646204747d1270a2a5661ea66ed1cced2631d546fdfb155959f9ec"
 [[package]]
 name = "xml2arrow"
 version = "0.20.0"
-source = "git+https://github.com/mluttikh/xml2arrow?rev=fb744e4c10d0f2a91ffb4c0ff57db3e3533a7fda#fb744e4c10d0f2a91ffb4c0ff57db3e3533a7fda"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "f68009e337cef8ccdb99086fb53c6ae32a6b76ab9804ac42898577b602b6ea11"
 dependencies = [
  "arrow",
  "atoi",
