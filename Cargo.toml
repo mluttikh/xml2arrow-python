@@ -9,7 +9,7 @@ name = "_xml2arrow"
 crate-type = ["cdylib"]
 
 [dependencies]
-xml2arrow = { version = "0.20.1", features = ["python"] }
+xml2arrow = { version = "0.21.0", features = ["python"] }
 arrow = { version = "60.1.0", features = ["pyarrow"] }
 
 [dependencies.pyo3]
