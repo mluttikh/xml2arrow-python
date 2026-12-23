@@ -4,7 +4,7 @@ version = 4
 
 [[package]]
 name = "_xml2arrow"
-version = "0.20.0"
+version = "0.20.1"
 dependencies = [
  "arrow",
  "pyo3",
@@ -1059,9 +1059,9 @@ checksum = "589f6da84c646204747d1270a2a5661ea66ed1cced2631d546fdfb155959f9ec"
 
 [[package]]
 name = "xml2arrow"
-version = "0.20.0"
+version = "0.20.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f68009e337cef8ccdb99086fb53c6ae32a6b76ab9804ac42898577b602b6ea11"
+checksum = "43709961e7ecb6c18cb738b958c47fa17b6e204438bdd8ff6f10772f888feaef"
 dependencies = [
  "arrow",
  "atoi",
