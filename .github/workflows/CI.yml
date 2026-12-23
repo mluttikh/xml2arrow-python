@@ -104,8 +104,17 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, windows-latest, macos-latest]
+        os: [ubuntu-latest, windows-latest]
         python-version: ["3.10", "3.11", "3.12", "3.13", "3.14", "3.15"]
+        # Only the oldest and newest Python on macOS. GitHub has few macOS
+        # machines, a job that gets none is cancelled, and one cancelled job
+        # stops a release. The versions share one abi3 wheel, and the ones in
+        # between are tested on the other two systems.
+        include:
+          - os: macos-latest
+            python-version: "3.10"
+          - os: macos-latest
+            python-version: "3.15"
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
